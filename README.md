@@ -35,6 +35,7 @@ This repository provides:
 ├── dataset/ - Dataset files and loaders
 ├── figures/ - Figures and visualizations (for README/paper)
 ├── graf-main/ - External dependency or submodule (Generative Radiance Fields)
+│ └── configs/ - Configuration files for training and experiments
 ├── models/ - Model architectures and implementations
 ├── renderings/ - Rendered outputs and experiment results
 ├── gan_training.py - GAN training script (entry point for training)
