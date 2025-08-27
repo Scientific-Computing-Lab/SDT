@@ -1,0 +1,15 @@
+conda create --prefix=/home/nadavsc/LIGHTBITS/envs/GRAFgpu1 python=3.8
+pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0
+pip install pytorch-ignite
+pip install tqdm
+pip install imageio==2.19.3
+pip install pyyaml
+pip install scikit-image==0.19.3
+pip install matplotlib
+pip install imageio-ffmpeg
+pip install scikit-learn
+pip install tensorboardX
+
+conda create --prefix=/home/nadavsc/LIGHTBITS/envs/GRAFgpu2 python=3.8
+pip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117
+
