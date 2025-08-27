@@ -23,8 +23,10 @@ This repository provides:
   - Noise level / perturbation type used  
   - Link to the original 2D slice *Sₜ* (for reference only).  
 
-![Reconstruction Example](figures/sym.gif)
-![Reconstruction Example](figures/sphere.gif)
+<p float="left">
+  <img src="figures/sym.gif" width="45%" />
+  <img src="figures/sphere.gif" width="45%" />
+</p>
 
 ## Repository Structure
 ```
