@@ -1,6 +1,6 @@
 expname: rt_sym_g_amp_360
 data:
-  datadir: /home/nadavsc/LIGHTBITS/projects/shaldag/mednerf/rt_dataset/dataset_g_amp_sym
+  datadir: datasets/rt_dataset/dataset_g_amp_sym
   imsize: 128
   white_bkgd: False
   radius: 9.5,10.5
