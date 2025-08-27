@@ -9,6 +9,12 @@ This repository provides:
 - **Radiance-field baseline model** – an adaptation of **Neural Radiance Fields (NeRF)** for **time-varying 3D reconstruction** from sparse projections, without requiring volume supervision.
 
 ## Dataset
+
+<p float="left">
+  <img src="figures/sym.gif" width="45%" />
+  <img src="figures/sphere.gif" width="45%" />
+</p>
+
 - **54 base dynamic sequences** of 3D volumes, each derived from a unique combination of *(g, 𝒜, a₀)* and containing multiple time steps *t*.   
 - **72 radiographs per 3D volume** (one per evenly spaced angle around the object).  
 - **Two object families**:  
@@ -23,10 +29,6 @@ This repository provides:
   - Noise level / perturbation type used  
   - Link to the original 2D slice *Sₜ* (for reference only).  
 
-<p float="left">
-  <img src="figures/sym.gif" width="45%" />
-  <img src="figures/sphere.gif" width="45%" />
-</p>
 
 ## Repository Structure
 ```
