@@ -41,6 +41,30 @@ This repository provides:
 └── README.md - Project documentation
 ```
 
+## Train a model
+Refer to graf-main folder and execute, replacing CONFIG.yaml with rt_g_amp_sym.yaml or rt_g_amp_sphere.yaml
+```
+python train.py configs/CONFIG.yaml
+```
+
+## Reconstruction given an X-ray
+After training a model, you can test its capacity to reconstruct 3D-aware CT projections given a single X-ray. 
+
+To execute the reconstruction execute:
+```
+python graf-main/render_xray_G.py --config_file graf-main/configs/rt_g_amp_sym.yaml \
+                        --xray_img_path datasets/rt_dataset/reconstruct/dataset_g_amp_sym/01 \
+                        --save_dir renderings/rt_sym_g_amp_01_res_128_100k \
+                        --model models/rt_sym_g_amp_iter_100k/model_best.pt \
+                        --save_every 25 \
+                        --psnr_stop 50 \
+                        --img_size 128
+```
+or
+```
+bash infer_rt_sym_g_amp.sh
+```
+
 ## Acknowledgments
 - Supported by the **Pazy Foundation** and the **Lynn and William Frankel Center for Computer Science**.  
 - Computational resources provided by the **NegevHPC project**.  
