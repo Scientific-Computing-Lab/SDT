@@ -46,6 +46,11 @@ Refer to graf-main folder and execute, replacing CONFIG.yaml with rt_g_amp_sym.y
 python train.py configs/CONFIG.yaml
 ```
 
+<img src="figures/sphere_train.gif" width="200" />
+Illustration of the latent space captured after training sphere interference objects' dataset.
+
+Different objects with the interference at different rotations can be observed.
+  
 ## Reconstruction given an X-ray
 After training a model, you can test its capacity to reconstruct 3D-aware CT projections given a single X-ray. 
 
