@@ -9,7 +9,7 @@ This repository provides:
 - **Radiance-field baseline model** – an adaptation of **Neural Radiance Fields (NeRF)** for **time-varying 3D reconstruction** from sparse projections, without requiring volume supervision.
 
 ## Dataset
-
+The dataset can be download [here](https://drive.google.com/drive/folders/1epam9mIbEY6ztUh7VujDKR8lBoa3xxYN?usp=sharing). 
 <p float="left">
   <img src="figures/sym.gif" width="45%" />
   <img src="figures/sphere.gif" width="45%" />
@@ -21,14 +21,12 @@ This repository provides:
   1. Perfectly symmetric volumes (solid-of-revolution).  
   2. Perturbed **symmetry-broken** volumes (with embedded spheres or density noise).  
   - The latter provides a harder testbed for reconstruction algorithms, ensuring models don’t rely on trivial symmetry.  
-
 - **Rich metadata** for each sample:  
   - Initial simulation parameters *(g, 𝒜, a₀)*  
   - Time index *t*  
   - View angle *θ* for each projection  
   - Noise level / perturbation type used  
   - Link to the original 2D slice *Sₜ* (for reference only).  
-
 
 ## Repository Structure
 ```
