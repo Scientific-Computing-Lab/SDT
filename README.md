@@ -9,7 +9,7 @@ This repository provides:
 - **Radiance-field baseline model** – an adaptation of **Neural Radiance Fields (NeRF)** for **time-varying 3D reconstruction** from sparse projections, without requiring volume supervision.
 
 ## Dataset
-The dataset can be download [here](https://drive.google.com/drive/folders/1epam9mIbEY6ztUh7VujDKR8lBoa3xxYN?usp=sharing). 
+
 <p float="left">
   <img src="figures/sym.gif" width="45%" />
   <img src="figures/sphere.gif" width="45%" />
