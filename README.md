@@ -70,6 +70,4 @@ bash infer_rt_sym_g_amp.sh
 ```
 
 ## Acknowledgments
-- Supported by the **Pazy Foundation** and the **Lynn and William Frankel Center for Computer Science**.  
-- Computational resources provided by the **NegevHPC project**.  
 - Our model is adapted from **[MedNeRF](https://github.com/abrilcf/mednerf)**, which pioneered the use of Neural Radiance Fields for sparse-view medical imaging. We thank the authors for making their code publicly available.  
